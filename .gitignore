@@ -1,0 +1,16 @@
+# Local places and Rojo build output
+places/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Generated tooling files
+sourcemap.json
+roblox.yml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
